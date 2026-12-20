@@ -184,7 +184,7 @@ I am interested in exploring emerging technologies and applying computational ap
 I am always interested in connecting with students, researchers, academics, and technology professionals to exchange ideas and explore opportunities for collaboration.
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="[YOUR_LINKEDIN_PROFILE_URL](https://www.linkedin.com/in/muhammad-usman-lakk-091596296/)">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/usmanlab888">
