@@ -84,15 +84,12 @@ Academic work involving deep learning-based intrusion detection and data poisoni
 
 ## 🌍 Languages
 
-## 🌍 Languages
-
 <p align="center">
-  🇬🇧 <b>English</b> &nbsp; | &nbsp;
-  🇵🇰 <b>Urdu</b> &nbsp; | &nbsp;
-  🇮🇳 <b>Hindi</b> &nbsp; | &nbsp;
-  🇯🇵 <b>Japanese</b>
+  <img src="https://img.shields.io/badge/🇬🇧_English-Professional-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🇵🇰_Urdu-Proficient-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🇮🇳_Hindi-Proficient-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🇯🇵_Japanese-JLPT_N5-red?style=for-the-badge" />
 </p>
-
 
 ---
 
