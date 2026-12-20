@@ -85,14 +85,18 @@ Academic work involving deep learning-based intrusion detection and data poisoni
 ## 🌍 Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🇬🇧_English-Professional-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🇵🇰_Urdu-Proficient-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🇮🇳_Hindi-Proficient-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🇯🇵_Japanese-JLPT_N5-red?style=for-the-badge" />
+  <img src="https://flagcdn.com/w40/gb.png" width="40" alt="United Kingdom"/> &nbsp;
+  <img src="https://flagcdn.com/w40/pk.png" width="40" alt="Pakistan"/> &nbsp;
+  <img src="https://flagcdn.com/w40/in.png" width="40" alt="India"/> &nbsp;
+  <img src="https://flagcdn.com/w40/jp.png" width="40" alt="Japan"/>
 </p>
 
----
-
+<p align="center">
+  <b>English</b> &nbsp; | &nbsp;
+  <b>Urdu</b> &nbsp; | &nbsp;
+  <b>Hindi</b> &nbsp; | &nbsp;
+  <b>Japanese</b>
+</p>
 ## 🎯 Areas of Interest
 
 Artificial Intelligence • Machine Learning • Data Science • Deep Learning • NLP • Semantic Web • Knowledge Graphs • Cyber Security • Cloud Computing
