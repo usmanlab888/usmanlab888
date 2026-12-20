@@ -84,10 +84,15 @@ Academic work involving deep learning-based intrusion detection and data poisoni
 
 ## 🌍 Languages
 
-- 🇬🇧 English — IELTS 7.5
-- 🇵🇰 Urdu — Proficient
-- 🇮🇳 Hindi — Proficient
-- 🇯🇵 Japanese — JLPT N5 (Beginner)
+## 🌍 Languages
+
+<p align="center">
+  🇬🇧 <b>English</b> &nbsp; | &nbsp;
+  🇵🇰 <b>Urdu</b> &nbsp; | &nbsp;
+  🇮🇳 <b>Hindi</b> &nbsp; | &nbsp;
+  🇯🇵 <b>Japanese</b>
+</p>
+
 
 ---
 
@@ -105,11 +110,21 @@ Artificial Intelligence • Machine Learning • Data Science • Deep Learning 
 
 ---
 
-## 🤝 Connect With Me
+🤝 Let's Connect!
+<p align="center">
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/Connect%20with%20me%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+  </a>
+  <a href="https://github.com/usmanlab888">
+    <img src="https://img.shields.io/badge/Follow%20me%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usmanlab888)
+<p align="center">
+  <i>Thanks for visiting my profile! Let's connect, collaborate and innovate. 🚀</i>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL)
-
-**Thanks for visiting my profile!** ⭐
+<p align="center">
+  🌍 United Kingdom | 🎓 Computer Science | 💡 Technology & Research
+</p>
 
