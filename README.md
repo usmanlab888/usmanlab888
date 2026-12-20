@@ -19,35 +19,35 @@ I am passionate about exploring emerging technologies, conducting research, and 
 - 📚 Always learning and developing new technical skills.
 
 ---
+## 🛠️ Tech Stack & Tools
 
-## 🛠️ Tech Stack
+### 👨‍💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql" height="50"/>
+</p>
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### 🤖 AI & Machine Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="50"/>
+</p>
 
-### AI & Machine Learning
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-7B2CBF?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
+### 📊 Data Science & Analytics
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" height="50"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="28"/>
+</p>
 
-### Data Analytics & Visualisation
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+### 🌐 Semantic Web & Development
+<p align="left">
+  <img src="https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge" height="28"/>
+  <img src="https://img.shields.io/badge/Protégé-00599C?style=for-the-badge" height="28"/>
+  <img src="https://skillicons.dev/icons?i=html,css,git,github" height="50"/>
+</p>
 
-### Semantic Technologies
-![Semantic Web](https://img.shields.io/badge/Semantic_Web-005571?style=for-the-badge)
-![SPARQL](https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge)
-![Ontologies](https://img.shields.io/badge/Ontologies-673AB7?style=for-the-badge)
-![Knowledge Graphs](https://img.shields.io/badge/Knowledge_Graphs-1565C0?style=for-the-badge)
-
-### Cloud & Development Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
+### ☁️ Cloud & Development Environment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,vscode,jupyter" height="50"/>
+</p>
 ---
 
 ## 🔬 Research & Academic Work
