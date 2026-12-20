@@ -152,23 +152,51 @@ Academic project investigating deep learning approaches for intrusion detection,
   <b>Hindi</b> &nbsp; | &nbsp;
   <b>Japanese</b>
 </p>
-## 🎯 Areas of Interest
+## 🎯 Research Interests & Focus Areas
 
-Artificial Intelligence • Machine Learning • Data Science • Deep Learning • NLP • Semantic Web • Knowledge Graphs • Cyber Security • Cloud Computing
+I am interested in exploring emerging technologies and applying computational approaches to real-world challenges.
+
+- 🤖 **Artificial Intelligence:** Intelligent systems, applied AI, and emerging AI technologies
+- 🧠 **Machine Learning & Deep Learning:** Predictive modelling, neural networks, and model evaluation
+- 📊 **Data Science & Analytics:** Data analysis, visualisation, and extracting meaningful insights
+- 💬 **Natural Language Processing:** Text analysis, language technologies, and NLP applications
+- 🌐 **Semantic Web & Knowledge Graphs:** Ontologies, knowledge representation, and linked data
+- 🔐 **Cybersecurity:** Intrusion detection, security analytics, and trustworthy computing
+- ☁️ **Cloud Computing:** Cloud platforms and scalable computing solutions
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=usmanlab888&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=usmanlab888&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmanlab888&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Programming Languages"/>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=usmanlab888&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=usmanlab888&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
-🤝 Let's Connect!
+## 🤝 Let's Connect
+
+I am always interested in connecting with students, researchers, academics, and technology professionals to exchange ideas and explore opportunities for collaboration.
+
 <p align="center">
   <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/usmanlab888">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning, researching, and building with technology.</i>
+</p>>
     <img src="https://img.shields.io/badge/Connect%20with%20me%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
   </a>
   <a href="https://github.com/usmanlab888">
