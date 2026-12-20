@@ -86,30 +86,57 @@ I am passionate about exploring emerging technologies, conducting research, and 
 
 ---
 
-## 💻 Featured Projects
+## 🚀 Featured Projects
 
-### 1. Machine Learning in Finance
-Machine learning approaches for analysing financial market data and predicting Bitcoin market trends.
-
-[View Repository](https://github.com/usmanlab888/ML-in-Finance)
-
-### 2. BTC/USDT Machine Learning
-Exploring machine learning techniques using cryptocurrency market datasets.
-
-[View Repository](https://github.com/usmanlab888/BTCUSDT_MOD00970_MachineLearning_BTCUSDT)
-
-### 3. Graphene Traceability
-A project exploring traceability and semantic technologies.
-
-[View Repository](https://github.com/usmanlab888/Graphene-trace)
-
-### 4. Cyber Security & Intrusion Detection
-Academic work involving deep learning-based intrusion detection and data poisoning experiments.
-
-[View Repository](https://github.com/usmanlab888/MOD_006570_Element_010_Project)
+A selection of my academic and practical projects across Machine Learning, Financial Analytics, Cybersecurity, and Semantic Technologies.
 
 ---
 
+### 📈 01. Machine Learning in Finance
+**Financial Market Analysis & Bitcoin Prediction**
+
+Exploring machine learning techniques for financial time-series analysis, Bitcoin market prediction, and strategy evaluation. The project investigates model performance, prediction confidence, and risk-aware trading approaches.
+
+**Key Areas:** Machine Learning · Financial Analytics · Python · Time-Series Analysis
+
+🔗 [Explore Repository](https://github.com/usmanlab888/ML-in-Finance)
+
+---
+
+### ₿ 02. BTC/USDT Machine Learning
+**Cryptocurrency Market Prediction**
+
+An applied machine learning project focused on analysing BTC/USDT market data and exploring predictive modelling techniques to identify patterns in cryptocurrency price movements.
+
+**Key Areas:** Python · Machine Learning · Cryptocurrency Analytics · Data Processing
+
+🔗 [Explore Repository](https://github.com/usmanlab888/BTCUSDT_MOD00970_MachineLearning_BTCUSDT)
+
+---
+
+### 🧪 03. Graphene Traceability
+**Traceability & Semantic Technologies**
+
+Exploring how digital technologies and semantic approaches can support traceability, information organisation, and knowledge representation within the graphene domain.
+
+**Key Areas:** Semantic Technologies · Knowledge Representation · Traceability
+
+🔗 [Explore Repository](https://github.com/usmanlab888/Graphene-trace)
+
+---
+
+### 🛡️ 04. Cybersecurity & Intrusion Detection
+**Deep Learning for Network Security**
+
+Academic project investigating deep learning approaches for intrusion detection, network security analysis, and data poisoning experiments.
+
+**Key Areas:** Cybersecurity · Deep Learning · Intrusion Detection · Machine Learning
+
+🔗 [Explore Repository](https://github.com/usmanlab888/MOD_006570_Element_010_Project)
+
+---
+
+⭐ **Areas of Interest:** Artificial Intelligence · Data Science · Financial Technology · Cybersecurity · Semantic Web
 ## 🌍 Languages
 
 <p align="center">
