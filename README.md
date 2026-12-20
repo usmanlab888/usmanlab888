@@ -1,38 +1,115 @@
-👋 Hi, I'm Usman!
+# Hi, I'm Usman 👋
 
-### Computer Science Postgraduate | Aspiring Researcher | Technology Enthusiast
+### MSc Computer Science Student | Machine Learning | Data Science | Semantic Technologies
 
-I'm currently pursuing an MSc in Computer Science at Anglia Ruskin University, UK. I enjoy exploring emerging technologies, developing innovative solutions, and working on academic and practical projects.
+🎓 MSc Computer Science student at Anglia Ruskin University, United Kingdom.
 
-🚀 About Me
+I am passionate about exploring emerging technologies, conducting research, and developing intelligent solutions through Artificial Intelligence, Machine Learning, Data Analytics and Semantic Technologies.
 
-- 🎓 MSc Computer Science – Anglia Ruskin University
-- 💻 BSc Computer Science
-- 🧠 Interested in Machine Learning, Artificial Intelligence and Data Science
-- 🔍 Exploring Semantic Web, Ontologies and Knowledge Graphs
-- ☁️ Learning Cloud Computing and AWS
+---
 
- 🛠️ Technical Skills
+## 🚀 About Me
 
-- Languages: Python, SQL
-- AI & ML: Machine Learning, Deep Learning, NLP
-- Data: Data Analytics, Power BI
-- Semantic Technologies: Ontologies, SPARQL, Knowledge Graphs
-- Cloud: AWS
+- 🎓 MSc Computer Science — Anglia Ruskin University
+- 🎓 BSc Computer Science — University of Sargodha
+- 🧠 Interested in Artificial Intelligence and Machine Learning
+- 🔬 Exploring research in Data Science and Semantic Technologies
+- 🌐 Interested in Knowledge Graphs, Ontologies and NLP
+- ☁️ Exploring Cloud Computing and AWS
+- 📚 Always learning and developing new technical skills.
 
- 📂 Featured Projects
+---
 
-- Graphene Traceability
-- Tollywood Movie Ontology
-- Machine Learning in Finance
-- Machine Learning for Imaging
-- Cyber Security Projects
+## 🛠️ Tech Stack
 
-## 🎯 Interests
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-Artificial Intelligence | Research | Data Science | Semantic Technologies | Cloud Computing
+### AI & Machine Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-7B2CBF?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
+
+### Data Analytics & Visualisation
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Semantic Technologies
+![Semantic Web](https://img.shields.io/badge/Semantic_Web-005571?style=for-the-badge)
+![SPARQL](https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge)
+![Ontologies](https://img.shields.io/badge/Ontologies-673AB7?style=for-the-badge)
+![Knowledge Graphs](https://img.shields.io/badge/Knowledge_Graphs-1565C0?style=for-the-badge)
+
+### Cloud & Development Tools
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+## 🔬 Research & Academic Work
+
+- **Graphene Traceability:** Exploring blockchain, semantic technologies and supply chain traceability.
+- **Tollywood Movie Ontology:** Developing an ontology-based representation of movie information and relationships.
+- **Machine Learning Research:** Exploring predictive modelling, model evaluation and deep learning.
+
+---
+
+## 💻 Featured Projects
+
+### 1. Machine Learning in Finance
+Machine learning approaches for analysing financial market data and predicting Bitcoin market trends.
+
+[View Repository](https://github.com/usmanlab888/ML-in-Finance)
+
+### 2. BTC/USDT Machine Learning
+Exploring machine learning techniques using cryptocurrency market datasets.
+
+[View Repository](https://github.com/usmanlab888/BTCUSDT_MOD00970_MachineLearning_BTCUSDT)
+
+### 3. Graphene Traceability
+A project exploring traceability and semantic technologies.
+
+[View Repository](https://github.com/usmanlab888/Graphene-trace)
+
+### 4. Cyber Security & Intrusion Detection
+Academic work involving deep learning-based intrusion detection and data poisoning experiments.
+
+[View Repository](https://github.com/usmanlab888/MOD_006570_Element_010_Project)
+
+---
+
+## 🌍 Languages
+
+- 🇬🇧 English — IELTS 7.5
+- 🇵🇰 Urdu — Proficient
+- 🇮🇳 Hindi — Proficient
+- 🇯🇵 Japanese — JLPT N5 (Beginner)
+
+---
+
+## 🎯 Areas of Interest
+
+Artificial Intelligence • Machine Learning • Data Science • Deep Learning • NLP • Semantic Web • Knowledge Graphs • Cyber Security • Cloud Computing
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=usmanlab888&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=usmanlab888&layout=compact&theme=tokyonight&hide_border=true)
+
+---
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/muhammad-usman-lakk-091596296/)
-- GitHub: [@usmanlab888](https://github.com/usmanlab888)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usmanlab888)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL)
+
+**Thanks for visiting my profile!** ⭐
+
