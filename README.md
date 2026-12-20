@@ -21,34 +21,39 @@ I am passionate about exploring emerging technologies, conducting research, and 
 ---
 ## 🛠️ Tech Stack & Tools
 
-### 👨‍💻 Programming Languages
+### 💻 Programming Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql" height="50"/>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="55" alt="Python"/></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL"/></a>
 </p>
 
-### 🤖 AI & Machine Learning
+### 🧠 Artificial Intelligence & Machine Learning
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="50"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="55" alt="TensorFlow PyTorch Scikit-learn"/>
 </p>
 
 ### 📊 Data Science & Analytics
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" height="50"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="28"/>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas" height="55" alt="NumPy Pandas"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="30" alt="Power BI"/>
 </p>
 
-### 🌐 Semantic Web & Development
+### 🌐 Semantic Web & Knowledge Technologies
 <p align="left">
-  <img src="https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge" height="28"/>
-  <img src="https://img.shields.io/badge/Protégé-00599C?style=for-the-badge" height="28"/>
-  <img src="https://skillicons.dev/icons?i=html,css,git,github" height="50"/>
+  <img src="https://img.shields.io/badge/Prot%C3%A9g%C3%A9-2C5282?style=for-the-badge" height="30" alt="Protégé"/>
+  <img src="https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge" height="30" alt="SPARQL"/>
+  <img src="https://img.shields.io/badge/Knowledge%20Graphs-673AB7?style=for-the-badge" height="30" alt="Knowledge Graphs"/>
 </p>
 
-### ☁️ Cloud & Development Environment
+### ☁️ Cloud & Development Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,docker,vscode,jupyter" height="50"/>
+  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,jupyter" height="55" alt="AWS Git GitHub VS Code Jupyter"/>
 </p>
----
+
+### 🗄️ Databases & Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,html,css" height="55" alt="MySQL SQLite HTML CSS"/>
+</p>
 
 ## 🔬 Research & Academic Work
 
