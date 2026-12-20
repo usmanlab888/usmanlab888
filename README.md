@@ -33,18 +33,41 @@ I am passionate about exploring emerging technologies, conducting research, and 
 </p>
 
 ### 📊 Data Science & Analytics
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas" height="55" alt="NumPy Pandas"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="30" alt="Power BI"/>
+  <a href="https://numpy.org/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy"/>
+  </a>
+  <a href="https://pandas.pydata.org/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas"/>
+  </a>
+  <a href="https://powerbi.microsoft.com/">
+    <img src="https://img.icons8.com/color/96/power-bi.png" width="55" height="55" alt="Power BI"/>
+  </a>
+  <a href="https://matplotlib.org/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="55" height="55" alt="Matplotlib"/>
+  </a>
 </p>
 
 ### 🌐 Semantic Web & Knowledge Technologies
-<p align="left">
-  <img src="https://img.shields.io/badge/Prot%C3%A9g%C3%A9-2C5282?style=for-the-badge" height="30" alt="Protégé"/>
-  <img src="https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge" height="30" alt="SPARQL"/>
-  <img src="https://img.shields.io/badge/Knowledge%20Graphs-673AB7?style=for-the-badge" height="30" alt="Knowledge Graphs"/>
-</p>
 
+<p align="left">
+  <a href="https://protege.stanford.edu/">
+    <img src="https://img.shields.io/badge/Prot%C3%A9g%C3%A9-2C5282?style=for-the-badge" height="32" alt="Protégé"/>
+  </a>
+  <a href="https://www.w3.org/TR/sparql11-query/">
+    <img src="https://img.shields.io/badge/SPARQL-FF6F00?style=for-the-badge" height="32" alt="SPARQL"/>
+  </a>
+  <a href="https://www.w3.org/RDF/">
+    <img src="https://img.shields.io/badge/RDF-4B6F8A?style=for-the-badge" height="32" alt="RDF"/>
+  </a>
+  <a href="https://www.w3.org/OWL/">
+    <img src="https://img.shields.io/badge/OWL-6741A5?style=for-the-badge" height="32" alt="OWL"/>
+  </a>
+  <a href="https://jena.apache.org/">
+    <img src="https://img.shields.io/badge/Apache%20Jena-D22128?style=for-the-badge" height="32" alt="Apache Jena"/>
+  </a>
+</p>
 ### ☁️ Cloud & Development Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,jupyter" height="55" alt="AWS Git GitHub VS Code Jupyter"/>
